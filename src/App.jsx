@@ -13,9 +13,9 @@ function App() {
       <Muhammad />
       <Azizbek />
       <Asadbek />
-      <Samir />
-      <Muhammadsodiq />
       <Elbek />
+      <Muhammadsodiq />
+      <Samir />
     </>
   );
 }
