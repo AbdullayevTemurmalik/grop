@@ -12,10 +12,10 @@ function App() {
     <>
       <Muhammad />
       <Azizbek />
-      <Muhammadsodiq />
-      <Elbek />
       <Asadbek />
       <Samir />
+      <Muhammadsodiq />
+      <Elbek />
     </>
   );
 }
