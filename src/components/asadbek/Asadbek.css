@@ -13,7 +13,11 @@ body {
 .services {
   max-width: 1400px;
   margin: 0 auto;
+<<<<<<< HEAD
   padding: 80px 0;
+=======
+  padding: 80px 0px;
+>>>>>>> 11597e6fe72b5f42d6c67636fc5d78015e8bdbe8
 }
 
 .services-header {
