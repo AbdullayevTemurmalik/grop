@@ -11,11 +11,11 @@ function App() {
   return (
     <>
       <Muhammad />
+      <Azizbek />
       <Muhammadsodiq />
       <Elbek />
-      <Samir />
       <Asadbek />
-      <Azizbek />
+      <Samir />
     </>
   );
 }
