@@ -1,0 +1,50 @@
+.nav-wrap{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+.nav-logo img {
+  height: 44px;
+  display: block;
+  user-select: none;
+}
+.nav-navi ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.nav-navi a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 15px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: background 160ms ease, color 160ms ease, transform 120ms ease;
+}
+.nav-navi a:hover,
+.nav-navi a:focus {
+  background: rgba(255, 255, 255, 0.06);
+  color: #000000;
+  transform: translateY(-1px);
+  outline: none;
+}
+.nav-btn button {
+  color: #000000;
+  border: none;
+  padding: 20px 20px;
+  font-size: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  border:  2px solid #191A23;
+}
+.nav-btn button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(11, 37, 77, 0.45);
+}
+.nav-btn button:active {
+  transform: translateY(0);
+  opacity: 0.95;
+}
